@@ -7,4 +7,4 @@ I was not able to clear the arp cache as I do not have administrative privileges
 
 ### Question
 
-ip -s -s neigh flush all
+Do dump your arp cache in linux you can use the ip command. Using "ip -s -s neigh flush all" will clear your ARP cache. For specific ARP entries you can use the arp command, arp -d <ip address>.
