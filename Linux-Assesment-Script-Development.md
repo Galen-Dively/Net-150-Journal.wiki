@@ -15,3 +15,8 @@ Using ip route I can added the default gateway
 
 I have compiled both of those into a file called setup_network.sh stored in my github\n
 
+
+The next thing I need to script is setting up http
+
+
+To secure my installing of Maria db I needed to pass HERE documents. This is because the mysql_secure_installtation
